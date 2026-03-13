@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enquire about BrightPath Tutoring programs and services">
+    <title>Enquire Now - BrightPath Tutoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page Wrapper -->
+    <div class="page-wrapper">
+        
+        <!-- Header with Navigation -->
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">BP</div>
+                    <span class="logo-text">BrightPath Tutoring</span>
+                </div>
+                
+                <nav>
+                    <ul id="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Programs</a></li>
+                        <li><a href="enquire.html" class="active">Enquire</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="enhancements.html">Enhancements</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="menu-toggle" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="container">
+                <h1>Enquire Now</h1>
+                <p>Get in touch to discuss your child's tutoring needs</p>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="container">
+            
+            <!-- Introduction -->
+            <section>
+                <p class="section-intro">
+                    Fill out the form below to request information about our tutoring programs. 
+                    One of our team members will contact you within 24 hours to discuss your needs 
+                    and arrange a free assessment if desired.
+                </p>
+            </section>
+
+            <!-- Enquiry Form -->
+            <section>
+                <div class="form-container">
+                    <!-- Form with POST method and Mercury test endpoint -->
+                    <form action="https://httpbin.org/post" method="POST" id="enquiry-form">
+                        
+                        <!-- Personal Information -->
+                        <fieldset style="border: none; padding: 0; margin-bottom: 1.5rem;">
+                            <legend style="font-size: 1.3rem; font-weight: bold; color: var(--primary-color); margin-bottom: 1rem;">Personal Information</legend>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstname">First Name *</label>
+                                    <input type="text" id="firstname" name="firstname" required 
+                                           placeholder="Enter your first name" pattern="[A-Za-z\s\-']+"
+                                           title="Please enter a valid first name">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="lastname">Last Name *</label>
+                                    <input type="text" id="lastname" name="lastname" required 
+                                           placeholder="Enter your last name" pattern="[A-Za-z\s\-']+"
+                                           title="Please enter a valid last name">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required 
+                                           placeholder="your.email@example.com"
+                                           title="Please enter a valid email address">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required 
+                                           placeholder="04xx xxx xxx or (02) xxxx xxxx"
+                                           pattern="[\d\s\+\(\)\-]+"
+                                           title="Please enter a valid phone number">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Tutoring Requirements -->
+                        <fieldset style="border: none; padding: 0; margin-bottom: 1.5rem;">
+                            <legend style="font-size: 1.3rem; font-weight: bold; color: var(--primary-color); margin-bottom: 1rem;">Tutoring Requirements</legend>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="preferred-subject">Preferred Subject *</label>
+                                    <select id="preferred-subject" name="preferred_subject" required>
+                                        <option value="">-- Select a Subject --</option>
+                                        <option value="mathematics">Mathematics</option>
+                                        <option value="english">English</option>
+                                        <option value="biology">Biology</option>
+                                        <option value="chemistry">Chemistry</option>
+                                        <option value="physics">Physics</option>
+                                        <option value="history">History</option>
+                                        <option value="geography">Geography</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="year-level">Student Year Level *</label>
+                                    <select id="year-level" name="year_level" required>
+                                        <option value="">-- Select Year Level --</option>
+                                        <option value="kindergarten">Kindergarten</option>
+                                        <option value="year1">Year 1</option>
+                                        <option value="year2">Year 2</option>
+                                        <option value="year3">Year 3</option>
+                                        <option value="year4">Year 4</option>
+                                        <option value="year5">Year 5</option>
+                                        <option value="year6">Year 6</option>
+                                        <option value="year7">Year 7</option>
+                                        <option value="year8">Year 8</option>
+                                        <option value="year9">Year 9</option>
+                                        <option value="year10">Year 10</option>
+                                        <option value="year11">Year 11</option>
+                                        <option value="year12">Year 12</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Tutoring Mode *</label>
+                                <div class="radio-group">
+                                    <label>
+                                        <input type="radio" name="tutoring_mode" value="in_center" required>
+                                        In-Center Tutoring (at our Sydney location)
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="tutoring_mode" value="online">
+                                        Online Tutoring (via video call)
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="tutoring_mode" value="home_visit">
+                                        Home Visit (Sydney metro area only)
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="tutoring_mode" value="not_sure">
+                                        Not Sure / Need Advice
+                                    </label>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Additional Information -->
+                        <fieldset style="border: none; padding: 0; margin-bottom: 1.5rem;">
+                            <legend style="font-size: 1.3rem; font-weight: bold; color: var(--primary-color); margin-bottom: 1rem;">Additional Information</legend>
+                            
+                            <div class="form-group">
+                                <label for="message">Message / Additional Details</label>
+                                <textarea id="message" name="message" 
+                                          placeholder="Please tell us about your child's current academic situation, specific goals, or any questions you have..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>How did you hear about us?</label>
+                                <div class="checkbox-group">
+                                    <label>
+                                        <input type="checkbox" name="referral_source" value="google">
+                                        Google Search
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="referral_source" value="social_media">
+                                        Social Media
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="referral_source" value="friend_family">
+                                        Friend or Family
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="referral_source" value="school">
+                                        School Referral
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="referral_source" value="other">
+                                        Other
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>
+                                    <input type="checkbox" name="newsletter" value="yes">
+                                    I would like to receive newsletters and updates about tutoring programs
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <!-- Form Actions -->
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Submit Enquiry</button>
+                            <button type="reset" class="btn btn-secondary" style="margin-left: 10px;">Reset Form</button>
+                        </div>
+
+                        <p style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem; color: var(--medium-gray);">
+                            Fields marked with * are required. We respect your privacy and will never share your information.
+                        </p>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Contact Information -->
+            <section>
+                <h2>Other Ways to Contact Us</h2>
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">📧</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@brightpath.edu.au</p>
+                            <p>We aim to respond within 24 hours.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">📞</div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>(02) 9876 5432</p>
+                            <p>Mon-Fri: 9am - 6pm</p>
+                            <p>Sat: 9am - 2pm</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">📍</div>
+                        <div>
+                            <h3>Visit Us</h3>
+                            <p>123 Education Street</p>
+                            <p>Sydney NSW 2000</p>
+                            <p>Australia</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>BrightPath Tutoring</h4>
+                    <p>Helping students achieve their full potential through personalized, engaging, and effective tutoring.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Our Programs</a></li>
+                        <li><a href="enquire.html">Enquire Now</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Email: info@brightpath.edu.au</li>
+                        <li>Phone: (02) 9876 5432</li>
+                        <li>Location: Sydney, NSW, Australia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 BrightPath Tutoring. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Simple Mobile Menu Script -->
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('show');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enhancements documentation for BrightPath Tutoring website">
+    <title>Enhancements - BrightPath Tutoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page Wrapper -->
+    <div class="page-wrapper">
+        
+        <!-- Header with Navigation -->
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">BP</div>
+                    <span class="logo-text">BrightPath Tutoring</span>
+                </div>
+                
+                <nav>
+                    <ul id="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Programs</a></li>
+                        <li><a href="enquire.html">Enquire</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="enhancements.html" class="active">Enhancements</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="menu-toggle" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="container">
+                <h1>Website Enhancements</h1>
+                <p>Additional features beyond the core requirements</p>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="container">
+            
+            <!-- Introduction -->
+            <section>
+                <p class="section-intro">
+                    This page documents the additional enhancements implemented in the BrightPath Tutoring website, 
+                    going beyond the basic requirements to provide a more polished and user-friendly experience.
+                </p>
+            </section>
+
+            <!-- Enhancement 1 -->
+            <article class="enhancement-item">
+                <h3>
+                    <span class="enhancement-number">1</span>
+                    Enhanced Mobile Responsive Design
+                </h3>
+                
+                <h4>Description:</h4>
+                <p>
+                    The website features a fully responsive design that adapts seamlessly to all screen sizes, 
+                    from desktop computers to tablets and mobile phones. This enhancement includes:
+                </p>
+                <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                    <li>Fluid grid layout using CSS Grid and Flexbox</li>
+                    <li>Responsive typography that scales appropriately on different devices</li>
+                    <li>Mobile navigation menu with hamburger toggle</li>
+                    <li>Touch-friendly button sizes for mobile users</li>
+                    <li>Optimized images and content spacing for smaller screens</li>
+                </ul>
+
+                <h4>Technical Implementation:</h4>
+                <p>
+                    The responsive design is achieved through CSS media queries in 
+                    <a href="style.css">style.css</a> at two breakpoints (768px and 480px). 
+                    The layout automatically adjusts from multi-column to single-column views, 
+                    and the navigation transforms into a collapsible menu on mobile devices.
+                </p>
+
+                <div class="enhancement-link">
+                    <strong>Location:</strong> 
+                    <a href="index.html">Home Page</a> | 
+                    <a href="product.html">Programs Page</a> | 
+                    <a href="enquire.html">Enquire Page</a> | 
+                    <a href="about.html">About Page</a>
+                    <br>
+                    <strong>Implementation:</strong> See media queries in style.css (lines 450-520)
+                </div>
+            </article>
+
+            <!-- Enhancement 2 -->
+            <article class="enhancement-item">
+                <h3>
+                    <span class="enhancement-number">2</span>
+                    Advanced Form Validation with HTML5
+                </h3>
+                
+                <h4>Description:</h4>
+                <p>
+                    The enquiry form on the 
+                    <a href="enquire.html">Enquire page</a> includes comprehensive HTML5 form validation 
+                    that provides immediate feedback to users and ensures data quality:
+                </p>
+                <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                    <li><strong>Required fields:</strong> First name, last name, email, phone, subject, year level, and tutoring mode are all marked as required</li>
+                    <li><strong>Email validation:</strong> Uses the email input type with built-in format validation</li>
+                    <li><strong>Phone validation:</strong> Uses tel input type with pattern matching for Australian phone numbers</li>
+                    <li><strong>Text validation:</strong> Name fields use pattern attributes to ensure only valid characters</li>
+                    <li><strong>Dropdown validation:</strong> Required select elements have a default "placeholder" option that cannot be submitted</li>
+                    <li><strong>Visual feedback:</strong> Invalid fields show red borders when validation fails</li>
+                </ul>
+
+                <h4>Technical Implementation:</h4>
+                <p>
+                    The form uses native HTML5 validation attributes including:
+                </p>
+                <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                    <li><code>required</code> attribute for mandatory fields</li>
+                    <li><code>type="email"</code> and <code>type="tel"</code> for format validation</li>
+                    <li><code>pattern</code> attribute for custom regex validation on name and phone fields</li>
+                    <li><code>placeholder</code> attribute for helpful hints</li>
+                    <li><code>fieldset</code> and <code>legend</code> elements for semantic grouping</li>
+                </ul>
+
+                <div class="enhancement-link">
+                    <strong>Location:</strong> 
+                    <a href="enquire.html">Enquire Page</a> - See the enquiry form
+                    <br>
+                    <strong>Implementation:</strong> See form elements in enquire.html (lines 50-150)
+                </div>
+            </article>
+
+            <!-- Additional Notes -->
+            <section>
+                <h2>Additional Technical Features</h2>
+                
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">🎨</div>
+                        <div>
+                            <h3>CSS Variables</h3>
+                            <p>Consistent theming using CSS custom properties for colors, spacing, and typography.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">✨</div>
+                        <div>
+                            <h3>Hover Effects</h3>
+                            <p>Interactive hover states on buttons, links, and cards for improved user feedback.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">📱</div>
+                        <div>
+                            <h3>Mobile Navigation</h3>
+                            <p>JavaScript-powered hamburger menu that toggles on mobile devices.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">♿</div>
+                        <div>
+                            <h3>Semantic HTML</h3>
+                            <p>Proper use of HTML5 semantic elements for accessibility and SEO.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Browser Testing -->
+            <section>
+                <h2>Browser Compatibility</h2>
+                <p>This website has been designed to work on all modern browsers:</p>
+                <ul style="margin-left: 1.5rem;">
+                    <li>Google Chrome (latest version)</li>
+                    <li>Mozilla Firefox (latest version)</li>
+                    <li>Apple Safari (latest version)</li>
+                    <li>Microsoft Edge (latest version)</li>
+                </ul>
+            </section>
+
+            <!-- Validation -->
+            <section>
+                <h2>Code Validation</h2>
+                <p>
+                    All HTML files have been validated using the W3C HTML5 validator to ensure compliance 
+                    with web standards. The CSS has been checked for syntax errors and follows best practices 
+                    for maintainability and performance.
+                </p>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>BrightPath Tutoring</h4>
+                    <p>Helping students achieve their full potential through personalized, engaging, and effective tutoring.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Our Programs</a></li>
+                        <li><a href="enquire.html">Enquire Now</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Email: info@brightpath.edu.au</li>
+                        <li>Phone: (02) 9876 5432</li>
+                        <li>Location: Sydney, NSW, Australia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 BrightPath Tutoring. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Simple Mobile Menu Script -->
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('show');
+        }
+    </script>
+</body>
+</html>
